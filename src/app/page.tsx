@@ -1,7 +1,5 @@
-export default function Home() {
-  return (
-    <main>
-      <div>Hello world!</div>
-    </main>
-  );
+import { EcommercePageClient } from "@/components/demos/ecommerce/ecommerce-page-client";
+
+export default function EcommerceDemoPage() {
+  return <EcommercePageClient />;
 }
